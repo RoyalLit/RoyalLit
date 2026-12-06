@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020D12,40:0A2E20,100:1E1E2E&height=220&section=header&text=PAHUL&fontSize=65&fontColor=A6E3A1&fontAlignY=38&animation=twinkling&desc=Full-Stack%20Developer%20%C2%B7%20UI%20Designer%20%C2%B7%20CS%20Undergrad&descSize=18&descAlignY=58" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A6E3A1&center=true&vCenter=true&width=800&lines=%24+whoami+%E2%86%92+Pahul+%7C+CS+Undergrad+%40+Amity;%24+stack+%E2%86%92+React+%C2%B7+Next.js+%C2%B7+Rust+%C2%B7+Node.js+%C2%B7+Supabase+%C2%B7+Tauri;%24+building+%E2%86%92+AgentMarshal+%7C+AI+desktop+agent+installer;%24+status+%E2%86%92+open+to+internships+%28full-stack%2C+mobile%2C+DevOps%29" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A6E3A1&center=true&vCenter=true&width=800&lines=%24+whoami+%E2%86%92+Pahul+%7C+CS+Undergrad+%40+Amity;%24+stack+%E2%86%92+Swift+%C2%B7+TypeScript+%C2%B7+React+%C2%B7+Next.js+%C2%B7+Rust+%C2%B7+Node.js;%24+building+%E2%86%92+PruneIt+%26+Cairn+%7C+Native+macOS+%26+P2P+tools;%24+status+%E2%86%92+open+to+internships+%28full-stack%2C+systems%2C+mobile%29" />
 
 <br/>
 
@@ -26,11 +26,11 @@
 I'm a Computer Science undergraduate who builds full products, not folder projects — from tamper-proof auth systems to campus-scale SaaS. Most of what I know came from shipping real things, breaking them, and debugging at 2 AM. Outside of code, I run a 4+ year freelance design practice, so I care as much about how something looks and feels as how it holds up under load.
 
 ```bash
-ROLE     : Full-Stack Developer / UI Designer
-EXP      : 4+ years design · 2+ years hands-on full-stack dev
-DOMAIN   : Campus SaaS · Mobility/Carpooling · E-commerce Trust & Safety
-STACK    : React · Next.js · Node.js · MongoDB · Supabase · React Native
-OPEN_TO  : Internships — Full-Stack · Mobile · DevOps
+ROLE     : Full-Stack & Native Systems Developer / UI Designer
+EXP      : 4+ years design · 2+ years hands-on software engineering
+DOMAIN   : Native macOS · P2P Systems · AI Tooling · Campus SaaS
+STACK    : Swift · TypeScript · React · Next.js · Electron · Node.js · React Native
+OPEN_TO  : Internships — Full-Stack · Systems/Native · Mobile
 ```
 
 ---
@@ -41,9 +41,9 @@ OPEN_TO  : Internships — Full-Stack · Mobile · DevOps
 <br/>
 <img src="https://skillicons.dev/icons?i=js,ts,py,rs,java,c,cpp&theme=dark" />
 
-**Frontend**
+**Frontend & Desktop**
 <br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,html,css,tailwind,figma&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,html,css,tailwind,electron,figma&theme=dark" />
 
 **Backend & APIs**
 <br/>
@@ -78,12 +78,14 @@ OPEN_TO  : Internships — Full-Stack · Mobile · DevOps
 ![LangChain](https://img.shields.io/badge/LangChain-313244?style=flat-square&labelColor=1E1E2E&color=A6E3A1)
 ![WebSockets](https://img.shields.io/badge/WebSockets-313244?style=flat-square&labelColor=1E1E2E&color=A6E3A1)
 
-> Currently deep in raw Node.js/Express/MongoDB (skipping managed BaaS on purpose to build real backend depth) and React Native/Expo for production mobile.
+> Currently deep in native macOS engineering (`SwiftUI` / `AppKit` / `XPC`) and zero-server encrypted P2P systems (`Hyperswarm` / `HyperDHT` / `Electron` + `Expo`).
 
 ---
 
 ### `$ specialties`
 
+![Native macOS](https://img.shields.io/badge/Native%20macOS-SwiftUI%2C%20AppKit%2C%20XPC-313244?style=flat-square&labelColor=1E1E2E&color=A6E3A1)
+![P2P & Crypto](https://img.shields.io/badge/P2P%20%26%20Crypto-Hyperswarm%2C%20HKDF%2C%20Ed25519-313244?style=flat-square&labelColor=1E1E2E&color=A6E3A1)
 ![Auth & Security](https://img.shields.io/badge/Auth%20%26%20Security-JWT%2FHMAC%2C%20RLS-313244?style=flat-square&labelColor=1E1E2E&color=A6E3A1)
 ![Realtime Systems](https://img.shields.io/badge/Realtime-Socket.io%2C%20Live%20Sync-313244?style=flat-square&labelColor=1E1E2E&color=A6E3A1)
 ![Multi-tenant SaaS](https://img.shields.io/badge/Architecture-Multi--tenant%20SaaS-313244?style=flat-square&labelColor=1E1E2E&color=A6E3A1)
@@ -95,13 +97,14 @@ OPEN_TO  : Internships — Full-Stack · Mobile · DevOps
 
 | Domain | Proficiency | Details |
 |---|---|---|
-| **AI & Desktop Systems** | ████████░░ Advanced | AgentMarshal · Rust · Tauri v2 · Multi-Agent Personas · SQLite WAL |
-| **Full-Stack Web** | ████████░░ Advanced | Next.js · React · Node.js · PostgreSQL · Programmatic SEO |
+| **Native macOS & Systems** | ████████░░ Advanced | PruneIt · Swift · SwiftUI · AppKit · XPC Helpers · Rust · Tauri v2 |
+| **P2P & Cryptography** | ███████░░░ Intermediate | Cairn · Hyperswarm · HyperDHT · HKDF-SHA256 · Ed25519 · SHA-256 |
+| **Full-Stack Web** | ████████░░ Advanced | Next.js · React · Node.js · PostgreSQL · Electron · Programmatic SEO |
 | **Auth & Security** | ████████░░ Advanced | HMAC-SHA256 JWTs · RBAC · RLS · Stealth portals |
 | **Creative Coding** | ██████░░░░ Intermediate | WebGL (OGL) · Web Audio API · MediaPipe · Canvas API |
-| **Mobile Dev** | ██████░░░░ Intermediate | React Native · Expo · Google Places · Socket.io |
-| **UI / Design Systems** | █████████░ Advanced | Figma · 4+ yrs freelance · Tailwind · shadcn/ui |
-| **Backend Architecture** | ███████░░░ Intermediate | Multi-tenant SaaS · Atomic RPCs · Audit logging |
+| **Mobile Dev** | ███████░░░ Intermediate | React Native · Expo · Bare Worklets · Swift · Socket.io |
+| **UI / Design Systems** | █████████░ Advanced | Figma · 4+ yrs freelance · Tailwind · shadcn/ui · Liquid Glass |
+| **Backend Architecture** | ███████░░░ Intermediate | Multi-tenant SaaS · Atomic RPCs · Audit logging · SQLite WAL |
 | **DevOps & Infra** | █████░░░░░ Learning | Vercel · Railway · GitHub Actions · Docker basics |
 
 ---
@@ -109,6 +112,42 @@ OPEN_TO  : Internships — Full-Stack · Mobile · DevOps
 ### `$ featured-projects`
 
 <details open>
+<summary><b>🧹 PruneIt — Native macOS Precision Storage Cleaner</b></summary>
+<br/>
+
+100% on-device native macOS precision storage cleaner for everyday users and developers — discovers rebuildable app/system caches, orphaned leftovers, developer toolchains (`DerivedData`, `node_modules`, Cargo, Docker), Simulator runtimes, and local AI model stores with zero telemetry and a Trash-first philosophy.
+
+| | |
+|---|---|
+| **Stack** | Swift · SwiftUI · AppKit · XPC Helper · Sparkle · Xcode 26+ |
+| **Scale** | macOS 13+ (Apple Silicon) · 10+ specialized scanners · v1.12.1+ |
+| **Impact** | Zero telemetry, Trash-first recovery, central `DeletionSafetyPolicy` |
+
+- Engineered a central `DeletionSafetyPolicy` and git-aware safety gates that block system roots, Keychains, Mail/Messages, and uncommitted project folders
+- Built a 3-tier architectural storage breakdown (`Storage Strata`) with Liquid Glass split view, Menu Bar companion, and scheduled Safe-tier cleaning
+- Added guarded cleanup for local AI model stores (Ollama, LM Studio, Hugging Face), Xcode Simulator runtimes, and Time Machine local snapshots (`tmutil`)
+
+</details>
+
+<details>
+<summary><b>🪨 Cairn — E2E Encrypted P2P File Transfer (Desktop + Mobile)</b></summary>
+<br/>
+
+Direct, end-to-end encrypted peer-to-peer file transfer between desktop (macOS, Windows, Linux) and mobile (iOS, Android) streaming in 64 KB chunks from sender disk to receiver disk with zero servers, accounts, or cloud storage.
+
+| | |
+|---|---|
+| **Stack** | TypeScript · Electron · React Native (Expo) · Hyperswarm / HyperDHT · Zustand · Vitest · Playwright |
+| **Scale** | Monorepo (4 shared packages + desktop & mobile apps) · 64 KB chunked streaming |
+| **Impact** | Zero-server E2E encrypted transfers with durable sidecar resume & SHA-256 verification |
+
+- Designed a versioned wire protocol (`@cairn/protocol`) with HKDF-SHA256 subkey derivation, Ed25519 device identities, and path sanitization
+- Built `@cairn/transfer-core` state machine with sliding-window backpressure (`MAX_IN_FLIGHT = 8`), per-chunk & whole-file SHA-256 verification, and durable resume
+- Shipped sandboxed Electron desktop app (`safeStorage`, tray, drag-and-drop) and Expo Dev Client mobile app (`expo-bare-kit` worklet, background/resume handling)
+
+</details>
+
+<details>
 <summary><b>🤖 AgentMarshal — Open-Source Multi-Agent AI Agency & Installer</b></summary>
 <br/>
 
@@ -318,18 +357,18 @@ A workflow-first Stream Deck alternative where an iPhone acts as remote and a Ma
 
 ```yaml
 building:
+  - PruneIt: native macOS precision storage cleaner (Swift / SwiftUI / AppKit)
+  - Cairn: zero-server E2E encrypted P2P file transfer (Electron + Expo + Hyperswarm)
   - AgentMarshal: open-source multi-agent AI desktop installer & engine
   - LookRides: premium intercity taxi booking platform
-  - Condense: real-time breath-fog mirror engine
-  - Crewmute: campus intercity carpool app
 learning:
-  - Rust systems programming & Tauri v2 desktop architecture
-  - Raw Node.js/Express/MongoDB depth
+  - Native macOS internals (AppKit, XPC Helpers, Sparkle, Liquid Glass)
+  - Peer-to-peer networking (Hyperswarm, HyperDHT, UDX holepunching)
 exploring:
   - Multi-agent concurrency locks & AI persona governance
-  - tRPC, Turborepo, Bun — modern TS tooling
+  - Cross-platform native/worklet runtimes (Bare, Tauri v2, Swift)
 open_to:
-  - Software Development Internships (Full-Stack · Mobile · DevOps)
+  - Software Development Internships (Full-Stack · Systems/Native · Mobile)
 ```
 
 ---
